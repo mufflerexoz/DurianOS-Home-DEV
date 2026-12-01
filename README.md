@@ -38,6 +38,7 @@ DurianOS Home is a home screen (launcher) for Android with the look and feel of 
 | All widgets (clocks, calendar, weather, battery, photos…) | — | ✅ |
 | Change any app icon (iOS icons, your photos) | — | ✅ |
 | Icon packs (Nova / ADW compatible) | — | ✅ |
+| Duo Mode for foldables, Scaling, resizable widgets | — | ✅ |
 
 **Pro is a single payment through Google Play.** There's no subscription, and you can restore it on a new phone with **Restore Purchase**.
 
